@@ -6,5 +6,5 @@ Welcome to the SEC335 wiki!
 * [NetCraft] (https://sitereport.netcraft.com/)
 
 ## [[Entry No. 2 NMAP]]
-*Scan Types
-*Scan Timing
+* [Scan Types]
+* [Scan Timing]
