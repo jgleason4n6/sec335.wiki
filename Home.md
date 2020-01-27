@@ -4,3 +4,7 @@ Welcome to the SEC335 wiki!
 ## [[Entry No. 1 Passive Recon Tools]]
 * [WHOIS] (https://www.whois.net/)
 * [NetCraft] (https://sitereport.netcraft.com/)
+
+## [[Entry No. 2 NMAP]]
+*Scan Types
+*Scan Timing
