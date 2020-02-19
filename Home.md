@@ -21,3 +21,6 @@ Welcome to the SEC335 wiki!
 * CEWl
 * RSMangler
 * Hydra
+
+## [[Entry No. 6 Metasploit Intro]]
+* Basic Usage
