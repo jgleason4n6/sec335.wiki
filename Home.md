@@ -25,7 +25,7 @@ Welcome to the SEC335 wiki!
 ## [[Entry No. 6 Metasploit Intro]]
 * Basic Usage
 
-##[[Entry No. 7 Metasploit Part 2]]
+## [[Entry No. 7 Metasploit Part 2]]
 * Host scanning
 * MySQL
 * SSH
