@@ -16,3 +16,8 @@ Welcome to the SEC335 wiki!
 ## [[Entry No. 4 Nessus]]
 * Usage
 * Commands
+
+## [[Entry No. 5 Password Guessing]]
+* CEWl
+* RSMangler
+* Hydra
