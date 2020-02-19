@@ -8,3 +8,6 @@ Welcome to the SEC335 wiki!
 ## [[Entry No. 2 NMAP]]
 * [Scan Types]
 * [Scan Timing]
+
+## [[Entry No. 3 OPENVAS]]
+* [Targets]
